@@ -1,4 +1,4 @@
-Feel free to add your project which use `hack.css` here.
+Feel free to add your project which uses `hack.css` here.
 
 ## Projects
 
