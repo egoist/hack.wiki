@@ -4,3 +4,5 @@ Feel free to add your project which uses `hack.css` here.
 
 - [elixir-lang.moscow](http://elixir-lang.moscow) - site for monthly Elixir meetups in Moscow, Russia.
   ![elixir-lang.moscow](http://imgur.com/qJCKXq7.png)
+- [hackcabin.com](http://hackcabin.com)
+  ![hackcabin.com screenshot](https://cloud.githubusercontent.com/assets/440298/19020624/f0dfce22-8873-11e6-953a-d58e4e46a0d1.png)
