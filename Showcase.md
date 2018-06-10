@@ -8,5 +8,5 @@ Feel free to add your project which uses `hack.css` here.
   ![hackcabin.com screenshot](https://cloud.githubusercontent.com/assets/440298/23494101/893790ee-ff4b-11e6-9517-a6e97911c0e6.png)
 - [slides](http://deadcoder0904.github.io/slides-official-website/) - Forget PowerPoint. Make HTML slides in a fly.
   ![slides](http://imgur.com/zA1FR8j.png)
-- [yvan-sraka.github.io](http://yvan-sraka.github.io) - personal web page of Yvan Sraka
+- [yvan-sraka.github.io](http://yvan-sraka.github.io) - personal web page of Yvan Sraka.
   ![yvan-sraka.github.io](https://i.imgur.com/MxrT1HJ.png)
