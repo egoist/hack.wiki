@@ -2,6 +2,8 @@ Feel free to add your project which uses `hack.css` here.
 
 ## Projects
 
+- [logbrowser](https://github.com/musa11971/logbrowser) - A browser application to browse log files.
+  ![logbrowser](https://i.imgur.com/849SGxS.png)
 - [elixir-lang.moscow](http://elixir-lang.moscow) - site for monthly Elixir meetups in Moscow, Russia.
   ![elixir-lang.moscow](http://imgur.com/qJCKXq7.png)
 - [hackcabin.com](http://hackcabin.com) - Hack Cabin is a site by Josh Habdas.
