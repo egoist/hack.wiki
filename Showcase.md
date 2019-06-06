@@ -13,5 +13,4 @@ Feel free to add your project which uses `hack.css` here.
   ![slides](http://imgur.com/zA1FR8j.png)
 - [yvan-sraka.github.io](http://yvan-sraka.github.io) - personal web page of Yvan Sraka.
   ![yvan-sraka.github.io](https://i.imgur.com/MxrT1HJ.png)
-- [fine.sh](https://fine.sh) - a static website generator similar to hack style.
-  ![fine.sh screenshot](https://user-images.githubusercontent.com/11304944/51591064-ec964480-1f26-11e9-8d99-ec25c27980ca.png)
+
