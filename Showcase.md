@@ -1,8 +1,6 @@
 Feel free to add your project which uses `hack.css` here.
 
 ## Projects
-- [jduri.xyz](https://jduri.xyz) - personal web page of Jonas Duri
-  ![https://jduri.xyz](https://imgur.com/zTHPEDF.png)
 - [logbrowser](https://github.com/musa11971/logbrowser) - A browser application to browse log files.
   ![logbrowser](https://i.imgur.com/849SGxS.png)
 - [elixir-lang.moscow](http://elixir-lang.moscow) - site for monthly Elixir meetups in Moscow, Russia.
