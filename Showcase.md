@@ -13,3 +13,5 @@ Feel free to add your project which uses `hack.css` here.
   ![yvan-sraka.github.io](https://i.imgur.com/MxrT1HJ.png)
 - [Awesome Search](https://dev.awesomelists.top/#/) - A web application makes you find what you want in awesome lists more quickly.
   ![Awesome Search](https://i.imgur.com/AGRiwyF.png)
+- [Codelatte XSS Labs](https://codelatte.net/labs/xss/) - We made a 'labs' where anyone can try and/or learn XSS in a basic way.
+  ![Codelatte XSS Labs](https://assets.codelatte.net/images/uploads/codelatte-net-labs-xss.png)
